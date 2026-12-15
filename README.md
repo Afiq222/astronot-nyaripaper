@@ -70,6 +70,32 @@ Uji skrip: `python scripts/buat_log.py` dan `python scripts/ringkas_log.py` tanp
 - Jumlah hasil database berubah tiap hari, makanya tanggal pencarian wajib dicatat.
 - Claude nggak ngarang paper atau DOI. Yang belum dicek ditulis "belum dicek".
 
+## 🌍 Pakai di luar Claude Code
+
+Format skill ini (`SKILL.md` + `references/` + `scripts/`) adalah format **Agent Skills**, jadi nggak cuma jalan di Claude Code.
+
+### claude.ai dan aplikasi Claude Desktop
+
+1. Unduh repo ini: tombol **Code → Download ZIP**, atau zip folder hasil `git clone`. Pastikan di dalam zip ada satu folder yang berisi `SKILL.md`.
+2. Buka **Settings → Capabilities → Skills** (nama menunya bisa sedikit beda tergantung versi aplikasi), aktifkan eksekusi kode kalau diminta, lalu **unggah zip-nya**.
+3. Di percakapan baru, unggah berkas yang dibutuhkan, lalu ngobrol kayak biasa.
+
+✅ Jalan, termasuk bikin berkas Excel log (`buat_log.py`) dan meringkasnya. Pencarian di situs database tetap kamu yang jalanin; unggah hasil ekspornya (CSV/RIS/BibTeX).
+
+### ChatGPT, Gemini, dan asisten AI lain
+
+Mereka nggak membaca `SKILL.md` secara otomatis, tapi isinya tetap bisa dipakai:
+
+1. Bikin asisten khusus (Custom GPT di ChatGPT, Gem di Gemini, atau fitur serupa).
+2. Tempel isi `SKILL.md` (tanpa bagian `---` di paling atas) ke kolom instruksi.
+3. Unggah berkas di folder `references/` sebagai berkas pengetahuan.
+
+⚠️ Nyusun *search string*, kriteria, dan nyaring hasil ekspor jalan. Berkas Excel log tergantung apakah asistennya bisa menjalankan Python; kalau nggak, minta tabelnya dalam bentuk teks lalu salin ke Excel sendiri.
+
+### Alat coding lain
+
+Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format `SKILL.md` yang sama. Cek dokumentasi alatmu soal letak folder skill-nya, lalu salin folder ini ke sana.
+
 ---
 
 ## 🚀 Seri astronot
