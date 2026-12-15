@@ -1,5 +1,7 @@
 # astronot-nyaripaper 🚀🔭
 
+> 📦 Bagian dari kumpulan [**astronot**](https://github.com/Afiq222/astronot): 5 skill Claude Code buat pejuang skripsi, TA, dan tesis.
+
 Skill [Claude Code](https://docs.claude.com/en/docs/claude-code) buat **nyari dan nyatet pencarian literatur secara sistematis**, biar tinjauan pustakamu punya jejak yang bisa dipertanggungjawabkan: string apa, di database mana, tanggal berapa, dapet berapa, kenapa dibuang, kenapa dipakai.
 
 ## Buat apa?
@@ -99,6 +101,8 @@ Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format
 ---
 
 ## 🚀 Seri astronot
+
+Semua skill ada di satu tempat: [**github.com/Afiq222/astronot**](https://github.com/Afiq222/astronot).
 
 | Skill | Buat apa |
 |---|---|
